@@ -24,7 +24,7 @@ python rag/backends.py     # prueba embeddings y OCR
 
 La UI escucha en `http://127.0.0.1:8765`. Desde otro equipo de la red:
 `./rag/servidor.sh --host 0.0.0.0` y abre `http://IP-DE-LA-MAC:8765`. Sin login:
-solo red de confianza, ver `PENDIENTES.md`.
+solo red de confianza.
 
 El boton `?` del encabezado abre la ayuda: preguntas de ejemplo por area y la lista
 de lo que el asistente puede hacer. Tocar una pregunta la envia tal cual. Si el indice

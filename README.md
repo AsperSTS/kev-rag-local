@@ -1,4 +1,26 @@
+<div align="center">
+
 # RAG Local con Kev
+
+**Asistente de negocio que corre en tu equipo, sin conexión.** Las cifras salen de la base de datos; el modelo solo redacta.
+
+![Python](https://img.shields.io/badge/Python-conda-3776AB?logo=python&logoColor=white)
+![Modelo](https://img.shields.io/badge/modelo-local-2ea44f)
+![Licencia](https://img.shields.io/badge/licencia-MIT-blue)
+
+<img src="screenshots/ventas.jpg" width="92%" alt="Comparativo de ventas">
+
+<table>
+  <tr>
+    <td width="33%"><img src="screenshots/inicio.jpg" alt="Inicio"></td>
+    <td width="33%"><img src="screenshots/inventario.jpg" alt="Consulta de inventario"></td>
+    <td width="33%"><img src="screenshots/politicas.jpg" alt="Consulta de políticas"></td>
+  </tr>
+</table>
+
+<sub>Capturas con datos de una empresa ficticia.</sub>
+
+</div>
 
 > Asistente local para consultas de empresa. Sin internet, sin API, todo en tu Mac.
 
