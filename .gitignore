@@ -28,3 +28,7 @@ tlapaleria-ferreteria-test/revision/
 .env*
 rag/data/consultas/
 rag/data/indice/
+
+# Local
+INVESTIGACION-imagenes.md
+PENDIENTES.md

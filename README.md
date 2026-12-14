@@ -60,7 +60,7 @@ python rag/eval_herramientas.py --solo-router   # 4 s
 
 La UI escucha en `127.0.0.1:8765`. Para verla desde otro equipo de la red:
 `./rag/servidor.sh --host 0.0.0.0` y entra a `http://IP-DE-LA-MAC:8765`. Sin login,
-solo en una red de confianza; ver `PENDIENTES.md`.
+solo en una red de confianza.
 
 ## Pruebas
 
@@ -194,7 +194,7 @@ Generacion con Qwen3.5-9B 4-bit: primer token 5.3 s, 11 tok/s, pico 7.3 GB. Kev 
 ## Limites conocidos
 
 Lo que se pospuso a proposito (login, TLS, dominio y despliegue) vive en
-`PENDIENTES.md`.
+la sección de acceso del proyecto.
 
 - Aritmetica: el 9B a 4 bits no calcula bien sobre una regla. Con "llevo 4 anios"
   contesto 16, 14 y 20 dias; la regla da 18. Por eso las cifras de datos van por SQL
