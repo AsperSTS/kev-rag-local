@@ -1,0 +1,16 @@
+# Nucleo del asistente. Instalar en un entorno propio, nunca en base.
+# Python 3.12 o 3.13.
+numpy>=1.26
+matplotlib>=3.8
+pillow>=10.0
+torch>=2.6,<3
+transformers>=5.0,<6
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+
+# Motor de texto en Mac (el backend `mlx` del plan).
+mlx-lm>=0.30 ; sys_platform == "darwin" and platform_machine == "arm64"
+
+# Enrutador Kev: el proyecto lo usa como clon en kev/, por sys.path.
+# Si se instala: pip install -e kev (requiere sus extras de serve).

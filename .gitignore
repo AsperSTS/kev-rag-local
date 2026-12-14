@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Plan de ejecucion propio de cada equipo.
+rag/config.json
+
+# Artefactos generados.
+rag/data/salida/
+rag/corpus/emb-*.npz
+
+# Pesos locales (11 GB).
+tools/models/
+
+# Repo ajeno: se clona aparte (ver README)
+kev/
+
+# Datos y artefactos locales
+rag/data/*.db
+rag/data/*.log
+rag/data/prueba-*
+rag/data/salida/
+rag/resultados-*.json
+tlapaleria-ferreteria-test/celdas/
+tlapaleria-ferreteria-test/lotes/
+tlapaleria-ferreteria-test/revision/
+.pytest_cache/
+.env*
+rag/data/consultas/
+rag/data/indice/

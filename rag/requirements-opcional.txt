@@ -1,0 +1,11 @@
+# Solo si se van a leer imagenes o escanear documentos.
+# Mac con Apple Silicon:
+mlx-vlm>=0.8 ; sys_platform == "darwin" and platform_machine == "arm64"
+ocrmac>=1.0 ; sys_platform == "darwin"
+
+# Cualquier plataforma, OCR sin binario del sistema:
+rapidocr>=3.0
+
+# Busqueda visual: separa el producto de la foto antes de vectorizarlo.
+# Sin rembg, recorte.py cae a u2net.onnx o a un umbral de borde.
+rembg[cpu]>=2.0

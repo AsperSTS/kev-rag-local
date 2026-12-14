@@ -1,0 +1,16 @@
+#	Código	Producto	Categoría	Por qué
+1	P002	Tornillo hexagonal 1/4 x 2" (Truper)	Tornillería	par con P003
+2	P003	Tornillo hexagonal 3/8 x 2" (Truper)	Tornillería	solo cambia diámetro
+3	P067	Cable calibre 12 (Viakon)	Eléctrico	par con P068
+4	P068	Cable calibre 10 (Viakon)	Eléctrico	solo cambia calibre
+5	P017	Broca para metal 1/4 (Truper)	Corte	par con P018
+6	P018	Broca para concreto 1/4 (Truper)	Corte	punta distinta
+7	P020	Disco de corte para metal 4 1/2" (Truper)	Corte	par con P021
+8	P021	Disco de corte para concreto 4 1/2" (Truper)	Corte	solo cambia etiqueta
+9	P050	Guante de carnaza (Truper)	Seguridad	par con P051
+10	P051	Guante de látex (Truper)	Seguridad	material distinto
+11	P176	Válvula de compuerta 1/2" (Foset)	Plomería	par con P177
+12	P177	Válvula de globo 1/2" (Foset)	Plomería	cuerpo muy parecido
+13	P122	Pintura vinílica blanca 4 L (Berel)	Pintura	texto y código de barras
+14	P140	Candado de latón 40 mm (Hermex)	Cerrajería	metal pulido y reflejos
+15	P048	Lente de seguridad claro (Truper)	Seguridad	transparente, difícil para rembg

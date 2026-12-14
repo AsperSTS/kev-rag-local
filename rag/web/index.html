@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Lexi</title>
+<script>
+  try {
+    if (localStorage.getItem("lateral") === "cerrado") {
+      document.documentElement.classList.add("sin-lateral");
+    }
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="/static/style.css?v=20261212d">
+</head>
+<body>
+<aside class="lateral" id="lateral" aria-label="Navegación">
+  <div class="lateral-marca">
+    <span class="lexi-logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" focusable="false">
+        <path d="M9 6.5v11h6"></path>
+      </svg>
+    </span>
+    <span class="lexi-nombre">Lexi</span>
+    <span class="punto" id="punto"></span>
+  </div>
+  <div class="lateral-linea"></div>
+  <nav class="lateral-nav" aria-label="Secciones">
+    <button class="lateral-item activo" id="navChat" type="button"
+            aria-current="page" title="Chat">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M20.5 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.6a8 8 0 1 1 15.1-3.9Z"></path>
+      </svg>
+      <span>Chat</span>
+    </button>
+  </nav>
+</aside>
+<div class="fondo-lateral" id="fondoLateral" hidden></div>
+
+<header class="barra">
+  <button class="icono" id="menu" type="button" aria-controls="lateral"
+          aria-expanded="true" aria-label="Ocultar barra lateral" title="Barra lateral">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <rect x="3" y="4.5" width="18" height="15" rx="2.5"></rect>
+      <path d="M9.5 4.5v15"></path>
+    </svg>
+  </button>
+  <div class="acciones-barra">
+    <span class="estado" id="estado">conectando…</span>
+    <button class="icono" id="ayudaBoton" type="button" aria-expanded="false"
+            aria-controls="ayuda" aria-label="Ideas de preguntas y qué puede hacer">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path d="M9.6 9.2a2.5 2.5 0 1 1 3.4 2.9c-.7.3-1 .9-1 1.6v.5"></path>
+        <circle cx="12" cy="17.3" r=".2" fill="currentColor" stroke="none"></circle>
+      </svg>
+      <span class="texto-boton">Ideas</span>
+    </button>
+    <button class="icono" id="nueva" type="button" aria-label="Nueva conversación"
+            title="Nueva conversación">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 5v14M5 12h14"></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="chat" aria-live="polite">
+  <section class="bienvenida" id="bienvenida">
+    <h1>¿Qué necesitas saber del negocio?</h1>
+    <p>Inventario, precios, ventas y políticas internas. Las cifras salen de la base,
+       el modelo solo redacta.</p>
+    <div class="sugerencias" id="sugerencias"></div>
+  </section>
+</main>
+
+<form id="forma" autocomplete="off">
+  <div class="caja">
+    <textarea id="texto" rows="1" aria-label="Tu pregunta"
+              placeholder="Escribe tu pregunta" disabled></textarea>
+    <div class="herramientas">
+      <button class="foto" id="foto" type="button" title="Buscar un producto por foto">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.5 11.5 12 20a5 5 0 0 1-7-7l8-8a3.5 3.5 0 0 1 5 5l-8 8a2 2 0 0 1-3-3l7.2-7.2"></path>
+        </svg>
+        <span>Foto</span>
+      </button>
+      <button id="enviar" class="enviar" type="submit" aria-label="Enviar pregunta" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 19V5M6 11l6-6 6 6"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div class="pie" id="pie">arrancando</div>
+</form>
+
+<input type="file" id="archivo" accept="image/*" hidden>
+
+<div class="velo" id="velo" hidden aria-hidden="true"></div>
+
+<section class="ayuda" id="ayuda" hidden role="dialog" aria-modal="true"
+         aria-labelledby="ayudaTitulo" tabindex="-1">
+  <div class="ayuda-cabeza">
+    <h2 id="ayudaTitulo">Ayuda</h2>
+    <button class="icono chico" id="cerrarAyuda" type="button" aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M6 6l12 12M18 6 6 18"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div class="ayuda-tabs" role="tablist" aria-label="Contenido de la ayuda">
+    <button class="tab activa" role="tab" id="tabPreguntas" aria-selected="true"
+            aria-controls="panePreguntas" type="button">Preguntas para probar</button>
+    <button class="tab" role="tab" id="tabCapacidades" aria-selected="false"
+            aria-controls="paneCapacidades" type="button">Qué puede hacer</button>
+  </div>
+
+  <div class="ayuda-cuerpo" id="panePreguntas" role="tabpanel" aria-labelledby="tabPreguntas">
+    <p class="ayuda-nota">Toca una pregunta para enviarla tal cual. Si quieres cambiarla,
+       escríbela en la caja.</p>
+    <div id="listaPreguntas"></div>
+  </div>
+
+  <div class="ayuda-cuerpo" id="paneCapacidades" role="tabpanel"
+       aria-labelledby="tabCapacidades" hidden>
+    <p class="ayuda-nota">Todo sale de la base de datos y de los documentos internos.
+       El modelo solo elige la herramienta y redacta.</p>
+    <ul class="capacidades" id="listaCapacidades"></ul>
+  </div>
+
+  <div class="ayuda-pie"><span class="solo-teclado">Esc o clic fuera</span><span
+       class="solo-tactil">Toca fuera</span> para cerrar</div>
+</section>
+
+<script src="/static/app.js?v=20261212d"></script>
+</body>
+</html>

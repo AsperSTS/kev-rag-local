@@ -1,0 +1,22 @@
+{"pregunta": "cuanto cable calibre 12 hay en el norte?", "herramienta": "existencia", "params": {"producto": "cable calibre 12", "almacen": "norte"}}
+{"pregunta": "hay cascos industriales en la bodega 2?", "herramienta": "existencia", "params": {"producto": "casco industrial", "almacen": "bodega 2"}}
+{"pregunta": "cuantas piezas de tornillo hexagonal 3/8 tenemos?", "herramienta": "existencia", "params": {"producto": "tornillo hexagonal 3/8"}}
+{"pregunta": "cuanto queda de cinta aislante negra?", "herramienta": "existencia", "params": {"producto": "cinta aislante negra"}}
+{"pregunta": "donde esta el pegamento pvc?", "herramienta": "existencia", "params": {"producto": "pegamento pvc"}}
+{"pregunta": "hay martillos en la bodega 2?", "herramienta": "existencia", "params": {"producto": "martillo de una libra", "almacen": "bodega 2"}}
+{"pregunta": "cuanto cuestan 200 guantes de carnaza?", "herramienta": "precio", "params": {"producto": "guante de carnaza", "cantidad": 200}}
+{"pregunta": "precio del casco industrial por mayoreo", "herramienta": "precio", "params": {"producto": "casco industrial"}}
+{"pregunta": "a como me sale el metro de cable calibre 10 si compro 500?", "herramienta": "precio", "params": {"producto": "cable calibre 10", "cantidad": 500}}
+{"pregunta": "cuanto sale la valvula de paso?", "herramienta": "precio", "params": {"producto": "valvula de paso"}}
+{"pregunta": "como nos fue este anio contra el anterior?", "herramienta": "comparativa", "params": {"metrica": "ventas"}}
+{"pregunta": "que tal nos fue en noviembre contra el anio pasado?", "herramienta": "comparativa", "params": {"metrica": "ventas", "mes": 11}}
+{"pregunta": "vendimos mas piezas que el anio pasado?", "herramienta": "comparativa", "params": {"metrica": "unidades"}}
+{"pregunta": "como va el margen de las llaves allen contra el anio pasado?", "herramienta": "comparativa", "params": {"metrica": "margen", "producto": "juego de llaves allen"}}
+{"pregunta": "compara las ventas de martillos entre 2025 y 2026", "herramienta": "comparativa", "params": {"metrica": "ventas", "anio_a": 2026, "anio_b": 2025, "producto": "martillo de una libra"}}
+{"pregunta": "cuantos dias de vacaciones me tocan si llevo 4 anios?", "herramienta": "vacaciones", "params": {"anios": 4}}
+{"pregunta": "quien autoriza una compra de 80 mil pesos?", "herramienta": "politica", "params": {}}
+{"pregunta": "me corte la mano con una sierra, que hago?", "herramienta": "politica", "params": {}}
+{"pregunta": "cuando me pagan el aguinaldo?", "herramienta": "politica", "params": {}}
+{"pregunta": "puedo trabajar desde otro pais dos meses?", "herramienta": "politica", "params": {}}
+{"pregunta": "cuantos dias de vacaciones tengo con 6 anios de antiguedad", "herramienta": "vacaciones", "params": {"anios": 6}}
+{"pregunta": "cuantos dias de vacaciones me dan con 11 anios", "herramienta": "vacaciones", "params": {"anios": 11}}

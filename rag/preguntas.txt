@@ -1,0 +1,6 @@
+# Una pregunta por linea. Se cargan Kev y el LLM una sola vez.
+Cuantos dias de vacaciones me tocan si llevo 4 anios?
+Quien autoriza una compra de 80 mil pesos?
+Me corte la mano con una sierra, que hago?
+Vale la pena comprar una empresa competidora?
+Puedo trabajar desde otro pais dos meses?
